@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#050208" />
+  <title>Merry Christmas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500&family=Dancing+Script:wght@500;600&family=Ma+Shan+Zheng&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+
+<body>
+  <!-- Fullscreen 3D WebGL Canvas -->
+  <canvas id="scene-canvas"></canvas>
+
+  <!-- Right-Side Calligraphic Greeting -->
+  <section id="greeting" class="greeting" aria-live="polite">
+    <h1 id="wish-title" class="wish-line wish-title">Merry Christmas</h1>
+    <div class="wish-poem">
+      <p id="wish-cn-1" class="wish-line wish-cn">愿你牵挂的人，这个冬天都好。</p>
+      <p id="wish-cn-2" class="wish-line wish-cn">替他们许愿的时候，</p>
+      <p id="wish-cn-3" class="wish-line wish-cn">记得给自己也留一个。</p>
+    </div>
+    <p id="wish-en" class="wish-line wish-en">May this winter be kind to you, too.</p>
+  </section>
+
+  <script type="module" src="noel.js"></script>
+</body>
+
+</html>
